@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Todo Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Todo Application</h1>
+
+    <div class="toolbar">
+      <div class="row">
+        <div class="input">
+          <input type="text" placeholder="Todo Title">
+        </div>
+        <div class="input" style="flex:1 1 260px;">
+          <input type="text" placeholder="Description">
+        </div>
+        <button class="btn btn-primary">Create Todo</button>
+      </div>
+      <div class="hint">Please enter todo title</div>
+    </div>
+
+    <div class="card">
+      <table>
+        <thead>
+          <tr>
+            <th class="col-check">
+              <input type="checkbox" aria-label="select all">
+            </th>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Status</th>
+            <th style="width:160px;">Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="col-check"><input type="checkbox" /></td>
+            <td>TodoList 1</td>
+            <td>This is first todo</td>
+            <td><span class="badge">Completed</span></td>
+            <td>
+              <div class="actions">
+                <button class="btn-sm btn-edit">Edit</button>
+                <button class="btn-sm btn-delete">Delete</button>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="col-check"><input type="checkbox" /></td>
+            <td>TodoList 2</td>
+            <td>This is second todo</td>
+            <td><span class="badge">Completed</span></td>
+            <td>
+              <div class="actions">
+                <button class="btn-sm btn-edit">Edit</button>
+                <button class="btn-sm btn-delete">Delete</button>
+              </div>
+            </td>
+          </tr>
+          <tr>
+            <td class="col-check"><input type="checkbox" /></td>
+            <td>TodoList 3</td>
+            <td>This is third todo</td>
+            <td><span class="badge">Completed</span></td>
+            <td>
+              <div class="actions">
+                <button class="btn-sm btn-edit">Edit</button>
+                <button class="btn-sm btn-delete">Delete</button>
+              </div>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+</body>
+</html>
